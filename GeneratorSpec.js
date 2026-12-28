@@ -85,8 +85,8 @@ describe('testGenerator', function () {
 
     beforeEach(function () {
       output = document.createElement('input')
-      leftPreview = document.createElement('input')
-      rightPreview = document.createElement('input')
+      leftPreview = document.createElement('span')
+      rightPreview = document.createElement('span')
       leftButton = document.createElement('button')
       rightButton = document.createElement('button')
       options = document.createElement('div')

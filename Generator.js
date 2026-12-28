@@ -163,7 +163,7 @@ endfunction
   },
   {
     title: 'Pipe character',
-    out: '|',
+    out: '\\|',
     preview: '|',
     buttonColour: 'info'
   },
